@@ -1,0 +1,583 @@
+{
+    "call_id": "call-happy_path_payment",
+    "direction": "inbound",
+    "amd_result": null,
+    "final_state": "ended",
+    "compliance": {
+        "recording_notice_delivered": true,
+        "verified_identity": true,
+        "mini_miranda_delivered": true,
+        "disclosure_never_before_rpc": true,
+        "voicemail_left": false
+    },
+    "latency_summary": {
+        "turns": 4,
+        "p50_v2v_ms": 457.0,
+        "p95_v2v_ms": 850.0,
+        "max_v2v_ms": 850.0,
+        "sla_target_p95_ms": 1200.0,
+        "within_sla": true,
+        "cache_hits": 2,
+        "barge_ins": 0
+    },
+    "transfer": null,
+    "diagnostics": {
+        "outbound_ulaw_frames": 405,
+        "barge_ins": 0,
+        "smart_turn_holds": 0,
+        "smart_turn_resumes": 0,
+        "smart_turn_timeouts": 0,
+        "stt_reconnects": 0,
+        "stt_chunks_replayed": 0,
+        "stt_swallowed_errors": 0,
+        "tts_cache_hits": 3,
+        "tts_cache_misses": 2,
+        "tts_silent_audio_alerts": 0,
+        "latency_summary": {
+            "turns": 4,
+            "p50_v2v_ms": 457.0,
+            "p95_v2v_ms": 850.0,
+            "max_v2v_ms": 850.0,
+            "sla_target_p95_ms": 1200.0,
+            "within_sla": true,
+            "cache_hits": 2,
+            "barge_ins": 0
+        }
+    },
+    "transcript": [
+        {
+            "role": "agent",
+            "text": "Thank you for calling Demo Resource Management. This call may be recorded for quality and compliance purposes. Am I speaking with [NAME_REDACTED]?"
+        },
+        {
+            "role": "caller",
+            "text": "Yes, this is [NAME_REDACTED] speaking"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you. To protect your privacy before I share any account details, could you please confirm the last four digits of your date of birth or ZIP code?"
+        },
+        {
+            "role": "caller",
+            "text": "My zip code ends in [DIGITS_REDACTED]"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you for verifying. This is an attempt to collect a debt, and any information obtained will be used for that purpose. Your account with Metro Telecom Services has a current balance of [AMOUNT_REDACTED]. Would you like to discuss a payment option, ask a question, or speak with a specialist?"
+        },
+        {
+            "role": "caller",
+            "text": "Can we set up a payment plan?"
+        },
+        {
+            "role": "agent",
+            "text": "I can help with that. We can set up two equal payments of [AMOUNT_REDACTED] or take the full balance today. Which works better for you, or would you prefer a specialist?"
+        },
+        {
+            "role": "caller",
+            "text": "Thank you, goodbye"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you for your time today. Have a great day. Goodbye."
+        }
+    ]
+}
+{
+    "call_id": "call-mid_sentence_pause_smart_turn",
+    "direction": "inbound",
+    "amd_result": null,
+    "final_state": "active",
+    "compliance": {
+        "recording_notice_delivered": true,
+        "verified_identity": true,
+        "mini_miranda_delivered": true,
+        "disclosure_never_before_rpc": true,
+        "voicemail_left": false
+    },
+    "latency_summary": {
+        "turns": 3,
+        "p50_v2v_ms": 457.0,
+        "p95_v2v_ms": 835.0,
+        "max_v2v_ms": 835.0,
+        "sla_target_p95_ms": 1200.0,
+        "within_sla": true,
+        "cache_hits": 2,
+        "barge_ins": 0
+    },
+    "transfer": null,
+    "diagnostics": {
+        "outbound_ulaw_frames": 310,
+        "barge_ins": 0,
+        "smart_turn_holds": 1,
+        "smart_turn_resumes": 1,
+        "smart_turn_timeouts": 0,
+        "stt_reconnects": 0,
+        "stt_chunks_replayed": 0,
+        "stt_swallowed_errors": 0,
+        "tts_cache_hits": 3,
+        "tts_cache_misses": 1,
+        "tts_silent_audio_alerts": 0,
+        "latency_summary": {
+            "turns": 3,
+            "p50_v2v_ms": 457.0,
+            "p95_v2v_ms": 835.0,
+            "max_v2v_ms": 835.0,
+            "sla_target_p95_ms": 1200.0,
+            "within_sla": true,
+            "cache_hits": 2,
+            "barge_ins": 0
+        }
+    },
+    "transcript": [
+        {
+            "role": "agent",
+            "text": "Thank you for calling Demo Resource Management. This call may be recorded for quality and compliance purposes. Am I speaking with [NAME_REDACTED]?"
+        },
+        {
+            "role": "caller",
+            "text": "Yes speaking"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you. To protect your privacy before I share any account details, could you please confirm the last four digits of your date of birth or ZIP code?"
+        },
+        {
+            "role": "caller",
+            "text": "My zip code is [DIGITS_REDACTED]"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you for verifying. This is an attempt to collect a debt, and any information obtained will be used for that purpose. Your account with Metro Telecom Services has a current balance of [AMOUNT_REDACTED]. Would you like to discuss a payment option, ask a question, or speak with a specialist?"
+        },
+        {
+            "role": "caller",
+            "text": "How much is my balance?"
+        },
+        {
+            "role": "agent",
+            "text": "Your current balance with Metro Telecom Services is [AMOUNT_REDACTED]. Would you like to set up a payment option?"
+        }
+    ]
+}
+{
+    "call_id": "call-stt_drop_recovery",
+    "direction": "inbound",
+    "amd_result": null,
+    "final_state": "transferred",
+    "compliance": {
+        "recording_notice_delivered": true,
+        "verified_identity": true,
+        "mini_miranda_delivered": true,
+        "disclosure_never_before_rpc": true,
+        "voicemail_left": false
+    },
+    "latency_summary": {
+        "turns": 3,
+        "p50_v2v_ms": 457.0,
+        "p95_v2v_ms": 460.0,
+        "max_v2v_ms": 460.0,
+        "sla_target_p95_ms": 1200.0,
+        "within_sla": true,
+        "cache_hits": 3,
+        "barge_ins": 0
+    },
+    "transfer": {
+        "ok": true,
+        "mode": "warm",
+        "target": "sip:collections-human@demo.local",
+        "reason": "caller_requested_agent",
+        "used_fallback_queue": false
+    },
+    "diagnostics": {
+        "outbound_ulaw_frames": 280,
+        "barge_ins": 0,
+        "smart_turn_holds": 0,
+        "smart_turn_resumes": 0,
+        "smart_turn_timeouts": 0,
+        "stt_reconnects": 1,
+        "stt_chunks_replayed": 1,
+        "stt_swallowed_errors": 1,
+        "tts_cache_hits": 4,
+        "tts_cache_misses": 0,
+        "tts_silent_audio_alerts": 0,
+        "latency_summary": {
+            "turns": 3,
+            "p50_v2v_ms": 457.0,
+            "p95_v2v_ms": 460.0,
+            "max_v2v_ms": 460.0,
+            "sla_target_p95_ms": 1200.0,
+            "within_sla": true,
+            "cache_hits": 3,
+            "barge_ins": 0
+        }
+    },
+    "transcript": [
+        {
+            "role": "agent",
+            "text": "Thank you for calling Demo Resource Management. This call may be recorded for quality and compliance purposes. Am I speaking with [NAME_REDACTED]?"
+        },
+        {
+            "role": "caller",
+            "text": "Yes speaking"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you. To protect your privacy before I share any account details, could you please confirm the last four digits of your date of birth or ZIP code?"
+        },
+        {
+            "role": "caller",
+            "text": "[DIGITS_REDACTED]"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you for verifying. This is an attempt to collect a debt, and any information obtained will be used for that purpose. Your account with Metro Telecom Services has a current balance of [AMOUNT_REDACTED]. Would you like to discuss a payment option, ask a question, or speak with a specialist?"
+        },
+        {
+            "role": "caller",
+            "text": "Please connect me to a human agent"
+        },
+        {
+            "role": "agent",
+            "text": "Of course. I am connecting you to a specialist now and passing along a brief summary so you won't have to repeat yourself."
+        }
+    ]
+}
+{
+    "call_id": "call-dispute_warm_transfer",
+    "direction": "inbound",
+    "amd_result": null,
+    "final_state": "transferred",
+    "compliance": {
+        "recording_notice_delivered": true,
+        "verified_identity": true,
+        "mini_miranda_delivered": true,
+        "disclosure_never_before_rpc": true,
+        "voicemail_left": false
+    },
+    "latency_summary": {
+        "turns": 3,
+        "p50_v2v_ms": 457.0,
+        "p95_v2v_ms": 460.0,
+        "max_v2v_ms": 460.0,
+        "sla_target_p95_ms": 1200.0,
+        "within_sla": true,
+        "cache_hits": 3,
+        "barge_ins": 1
+    },
+    "transfer": {
+        "ok": true,
+        "mode": "warm",
+        "target": "sip:collections-human@demo.local",
+        "reason": "dispute",
+        "used_fallback_queue": false
+    },
+    "diagnostics": {
+        "outbound_ulaw_frames": 280,
+        "barge_ins": 1,
+        "smart_turn_holds": 0,
+        "smart_turn_resumes": 0,
+        "smart_turn_timeouts": 0,
+        "stt_reconnects": 0,
+        "stt_chunks_replayed": 0,
+        "stt_swallowed_errors": 0,
+        "tts_cache_hits": 4,
+        "tts_cache_misses": 0,
+        "tts_silent_audio_alerts": 0,
+        "latency_summary": {
+            "turns": 3,
+            "p50_v2v_ms": 457.0,
+            "p95_v2v_ms": 460.0,
+            "max_v2v_ms": 460.0,
+            "sla_target_p95_ms": 1200.0,
+            "within_sla": true,
+            "cache_hits": 3,
+            "barge_ins": 1
+        }
+    },
+    "transcript": [
+        {
+            "role": "agent",
+            "text": "Thank you for calling Demo Resource Management. This call may be recorded for quality and compliance purposes. Am I speaking with [NAME_REDACTED]?"
+        },
+        {
+            "role": "caller",
+            "text": "Yes this is [NAME_REDACTED]"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you. To protect your privacy before I share any account details, could you please confirm the last four digits of your date of birth or ZIP code?"
+        },
+        {
+            "role": "caller",
+            "text": "[DIGITS_REDACTED]"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you for verifying. This is an attempt to collect a debt, and any information obtained will be used for that purpose. Your account with Metro Telecom Services has a current balance of [AMOUNT_REDACTED]. Would you like to discuss a payment option, ask a question, or speak with a specialist?"
+        },
+        {
+            "role": "caller",
+            "text": "I dispute this charge, I already paid"
+        },
+        {
+            "role": "agent",
+            "text": "Of course. I am connecting you to a specialist now and passing along a brief summary so you won't have to repeat yourself."
+        }
+    ]
+}
+{
+    "call_id": "call-cease_and_desist_before_rpc",
+    "direction": "inbound",
+    "amd_result": null,
+    "final_state": "transferred",
+    "compliance": {
+        "recording_notice_delivered": true,
+        "verified_identity": false,
+        "mini_miranda_delivered": false,
+        "disclosure_never_before_rpc": true,
+        "voicemail_left": false
+    },
+    "latency_summary": {
+        "turns": 1,
+        "p50_v2v_ms": 460.0,
+        "p95_v2v_ms": 460.0,
+        "max_v2v_ms": 460.0,
+        "sla_target_p95_ms": 1200.0,
+        "within_sla": true,
+        "cache_hits": 1,
+        "barge_ins": 0
+    },
+    "transfer": {
+        "ok": true,
+        "mode": "warm",
+        "target": "sip:collections-human@demo.local",
+        "reason": "cease_and_desist",
+        "used_fallback_queue": false
+    },
+    "diagnostics": {
+        "outbound_ulaw_frames": 140,
+        "barge_ins": 0,
+        "smart_turn_holds": 0,
+        "smart_turn_resumes": 0,
+        "smart_turn_timeouts": 0,
+        "stt_reconnects": 0,
+        "stt_chunks_replayed": 0,
+        "stt_swallowed_errors": 0,
+        "tts_cache_hits": 2,
+        "tts_cache_misses": 0,
+        "tts_silent_audio_alerts": 0,
+        "latency_summary": {
+            "turns": 1,
+            "p50_v2v_ms": 460.0,
+            "p95_v2v_ms": 460.0,
+            "max_v2v_ms": 460.0,
+            "sla_target_p95_ms": 1200.0,
+            "within_sla": true,
+            "cache_hits": 1,
+            "barge_ins": 0
+        }
+    },
+    "transcript": [
+        {
+            "role": "agent",
+            "text": "Thank you for calling Demo Resource Management. This call may be recorded for quality and compliance purposes. Am I speaking with [NAME_REDACTED]?"
+        },
+        {
+            "role": "caller",
+            "text": "Stop calling me, talk to my lawyer"
+        },
+        {
+            "role": "agent",
+            "text": "Of course. I am connecting you to a specialist now and passing along a brief summary so you won't have to repeat yourself."
+        }
+    ]
+}
+{
+    "call_id": "call-outbound_reminder_happy_path",
+    "direction": "outbound",
+    "amd_result": "human",
+    "final_state": "ended",
+    "compliance": {
+        "recording_notice_delivered": true,
+        "verified_identity": true,
+        "mini_miranda_delivered": true,
+        "disclosure_never_before_rpc": true,
+        "voicemail_left": false
+    },
+    "latency_summary": {
+        "turns": 4,
+        "p50_v2v_ms": 457.0,
+        "p95_v2v_ms": 850.0,
+        "max_v2v_ms": 850.0,
+        "sla_target_p95_ms": 1200.0,
+        "within_sla": true,
+        "cache_hits": 2,
+        "barge_ins": 0
+    },
+    "transfer": null,
+    "diagnostics": {
+        "outbound_ulaw_frames": 405,
+        "barge_ins": 0,
+        "smart_turn_holds": 0,
+        "smart_turn_resumes": 0,
+        "smart_turn_timeouts": 0,
+        "stt_reconnects": 0,
+        "stt_chunks_replayed": 0,
+        "stt_swallowed_errors": 0,
+        "tts_cache_hits": 3,
+        "tts_cache_misses": 2,
+        "tts_silent_audio_alerts": 0,
+        "latency_summary": {
+            "turns": 4,
+            "p50_v2v_ms": 457.0,
+            "p95_v2v_ms": 850.0,
+            "max_v2v_ms": 850.0,
+            "sla_target_p95_ms": 1200.0,
+            "within_sla": true,
+            "cache_hits": 2,
+            "barge_ins": 0
+        }
+    },
+    "transcript": [
+        {
+            "role": "agent",
+            "text": "Hello, this is the automated assistant calling from Demo Resource Management. This call may be recorded for quality and compliance purposes. Am I speaking with [NAME_REDACTED]?"
+        },
+        {
+            "role": "caller",
+            "text": "Yes, this is [NAME_REDACTED] speaking"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you. To protect your privacy before I share any account details, could you please confirm the last four digits of your date of birth or ZIP code?"
+        },
+        {
+            "role": "caller",
+            "text": "[DIGITS_REDACTED]"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you for verifying. This is an attempt to collect a debt, and any information obtained will be used for that purpose. Your account with Metro Telecom Services has a current balance of [AMOUNT_REDACTED]. Would you like to discuss a payment option, ask a question, or speak with a specialist?"
+        },
+        {
+            "role": "caller",
+            "text": "Can we set up a payment plan?"
+        },
+        {
+            "role": "agent",
+            "text": "I can help with that. We can set up two equal payments of [AMOUNT_REDACTED] or take the full balance today. Which works better for you, or would you prefer a specialist?"
+        },
+        {
+            "role": "caller",
+            "text": "Thank you, goodbye"
+        },
+        {
+            "role": "agent",
+            "text": "Thank you for your time today. Have a great day. Goodbye."
+        }
+    ]
+}
+{
+    "call_id": "call-outbound_voicemail_limited_content",
+    "direction": "outbound",
+    "amd_result": "voicemail",
+    "final_state": "ended",
+    "compliance": {
+        "recording_notice_delivered": false,
+        "verified_identity": false,
+        "mini_miranda_delivered": false,
+        "disclosure_never_before_rpc": true,
+        "voicemail_left": true
+    },
+    "latency_summary": {
+        "turns": 0,
+        "p50_v2v_ms": 0.0,
+        "p95_v2v_ms": 0.0,
+        "max_v2v_ms": 0.0,
+        "sla_target_p95_ms": 1200.0,
+        "within_sla": true,
+        "cache_hits": 0,
+        "barge_ins": 0
+    },
+    "transfer": null,
+    "diagnostics": {
+        "outbound_ulaw_frames": 70,
+        "barge_ins": 0,
+        "smart_turn_holds": 0,
+        "smart_turn_resumes": 0,
+        "smart_turn_timeouts": 0,
+        "stt_reconnects": 0,
+        "stt_chunks_replayed": 0,
+        "stt_swallowed_errors": 0,
+        "tts_cache_hits": 1,
+        "tts_cache_misses": 0,
+        "tts_silent_audio_alerts": 0,
+        "latency_summary": {
+            "turns": 0,
+            "p50_v2v_ms": 0.0,
+            "p95_v2v_ms": 0.0,
+            "max_v2v_ms": 0.0,
+            "sla_target_p95_ms": 1200.0,
+            "within_sla": true,
+            "cache_hits": 0,
+            "barge_ins": 0
+        }
+    },
+    "transcript": [
+        {
+            "role": "agent",
+            "text": "Hello, this is Demo Resource Management. Please return our call at your earliest convenience. Thank you."
+        }
+    ]
+}
+{
+    "call_id": "call-outbound_blocked_tcpa_hours",
+    "direction": "outbound",
+    "amd_result": null,
+    "final_state": "ended",
+    "compliance": {
+        "recording_notice_delivered": false,
+        "verified_identity": false,
+        "mini_miranda_delivered": false,
+        "disclosure_never_before_rpc": true,
+        "voicemail_left": false
+    },
+    "latency_summary": {
+        "turns": 0,
+        "p50_v2v_ms": 0.0,
+        "p95_v2v_ms": 0.0,
+        "max_v2v_ms": 0.0,
+        "sla_target_p95_ms": 1200.0,
+        "within_sla": true,
+        "cache_hits": 0,
+        "barge_ins": 0
+    },
+    "transfer": null,
+    "diagnostics": {
+        "outbound_ulaw_frames": 0,
+        "barge_ins": 0,
+        "smart_turn_holds": 0,
+        "smart_turn_resumes": 0,
+        "smart_turn_timeouts": 0,
+        "stt_reconnects": 0,
+        "stt_chunks_replayed": 0,
+        "stt_swallowed_errors": 0,
+        "tts_cache_hits": 0,
+        "tts_cache_misses": 0,
+        "tts_silent_audio_alerts": 0,
+        "policy_blocked": true,
+        "rejection_reason": "outside_calling_hours",
+        "latency_summary": {
+            "turns": 0,
+            "p50_v2v_ms": 0.0,
+            "p95_v2v_ms": 0.0,
+            "max_v2v_ms": 0.0,
+            "sla_target_p95_ms": 1200.0,
+            "within_sla": true,
+            "cache_hits": 0,
+            "barge_ins": 0
+        }
+    },
+    "transcript": []
+}

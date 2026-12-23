@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "live-call-service"
+version = "0.2.0"
+description = "Scalable, zero-dependency Voice AI telephony & handover prototype (Python 3.9+ stdlib core)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+live = [
+    "pipecat-ai[daily,openai,sarvam]==1.2.0",
+    "twilio>=9.0.0",
+    "fastapi>=0.110.0",
+    "uvicorn>=0.27.0",
+    "websockets>=12.0",
+    "httpx>=0.26.0",
+    "python-dotenv>=1.0.0",
+]
+dev = [
+    "pytest>=7.4",
+    "ruff>=0.4",
+    "mypy>=1.8",
+]
+
+[project.scripts]
+live-call-server = "live_call_service.api.server:run_server"
+live-call-sim = "live_call_service.application.simulator:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
